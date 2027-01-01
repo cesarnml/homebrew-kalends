@@ -1,6 +1,6 @@
 cask "kalends" do
-  version "0.4.0"
-  sha256 "6a8addf3c0cb7fb6c3539a09e474545eb3967a49e17ce4d7a0d95a5df1b2994c"
+  version "0.4.1"
+  sha256 "b7fae45e288c9463b7859aee88b3fc087847111b73f196a5149ab4df4530d872"
 
   url "https://github.com/cesarnml/kalends/releases/download/v#{version}/Kalends.dmg"
   name "Kalends"
